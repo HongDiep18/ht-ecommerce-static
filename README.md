@@ -244,10 +244,3 @@ HT_Shop/
 ```
 
 ---
-
-## License and third-party credits
-
-- Template basis: **Bikin** by BootstrapMade (see header comments in `assets/js/main.js` and [BootstrapMade license](https://bootstrapmade.com/license/)).
-- Vendor libraries retain their respective licenses under `assets/vendor/`.
-
-For a host-specific guide (e.g. only cPanel or only Azure), name the platform and we can extend section 7.
